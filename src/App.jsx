@@ -195,9 +195,12 @@ export default function App() {
                         <div className="bg-primary p-2 rounded-lg">
                             <Github className="w-6 h-6 text-primary-foreground" />
                         </div>
-                        <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-primary">
-                            GitTube Finder
-                        </h1>
+                        <div className="flex flex-col">
+                            <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-primary leading-none">
+                                GitTube Finder
+                            </h1>
+                            <span className="text-[10px] text-muted-foreground font-medium">by Sumit Mishra</span>
+                        </div>
                     </div>
                     <div className="flex items-center gap-2">
                         <Button
